@@ -498,3 +498,6 @@ a { color: inherit; }
 .site-footer .logo-text { display: inline-block; margin-bottom: 10px; }
 .partner { margin-top: 24px; }
 .card p a { color: var(--accent); }
+.logo { gap: 10px; text-decoration: none; }
+.logo .logo-badge { height: 52px; width: auto; }
+.footer-badge { display: block; width: 96px; height: auto; margin: 0 auto 12px; }
