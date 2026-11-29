@@ -501,3 +501,10 @@ a { color: inherit; }
 .logo { gap: 10px; text-decoration: none; }
 .logo .logo-badge { height: 52px; width: auto; }
 .footer-badge { display: block; width: 96px; height: auto; margin: 0 auto 12px; }
+.hero-grid { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center; }
+.hero-logo { width: 190px; height: auto; filter: drop-shadow(0 6px 18px rgba(0,0,0,0.45)); }
+@media (min-width: 820px) {
+    .hero-grid { grid-template-columns: 1fr 320px; }
+    .hero-grid > div { grid-row: 1; grid-column: 1; }
+    .hero-logo { width: 320px; grid-column: 2; justify-self: end; }
+}
