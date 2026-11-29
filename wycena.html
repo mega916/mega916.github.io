@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wycena online: spawanie, szlifowanie, cięcie | Mega-spaw</title>
-    <meta name="description" content="Opisz robotę spawalniczą w 4 krokach, a przygotuję wycenę. Spawanie MIG/MAG, szlifowanie, cięcie, wiercenie. Bezpłatnie i bez zobowiązań. Mega-spaw, Dolny Śląsk.">
+    <title>Wycena online: konstrukcje stalowe i spawanie | Mega-spaw</title>
+    <meta name="description" content="Opisz konstrukcję stalową albo robotę spawalniczą w 4 krokach, a przygotuję wycenę. Spawanie MIG/MAG, szlifowanie, cięcie, wiercenie. Bezpłatnie i bez zobowiązań. Mega-spaw, Dolny Śląsk.">
     <meta name="theme-color" content="#1e2329">
     <link rel="canonical" href="https://mega916.github.io/wycena.html">
     <meta property="og:type" content="website">
@@ -42,7 +42,7 @@
     <section class="hero page-hero">
         <div class="container">
             <p class="eyebrow">Wycena online</p>
-            <h1>Wycena spawania i obróbki stali</h1>
+            <h1>Wycena konstrukcji stalowych i spawania</h1>
             <p class="lead">Odpowiedz na 4 pytania i wyślij zapytanie. Odpiszę z ceną i terminem. Bezpłatnie i bez zobowiązań.</p>
         </div>
     </section>
@@ -61,7 +61,7 @@
             <h2>Opis roboty</h2>
             <div class="field">
                 <label for="desc">Co to za element i co z nim zrobić?</label>
-                <textarea id="desc" rows="3" placeholder="Np. pęknięta rama przyczepy, ok. 40 cm spoiny do zrobienia na nowo."></textarea>
+                <textarea id="desc" rows="3" placeholder="Np. stelaż pod zbiornik 2 × 1 m, wys. 80 cm, z profili 60×60."></textarea>
             </div>
             <div class="field">
                 <label for="size">Ile tego jest?</label>
@@ -164,7 +164,8 @@
 const OPCJE = {
     contactEmail: "megaspaw1@gmail.com",
     types: {
-        weld:   { label: "Spawanie MIG/MAG", hint: "konstrukcje, łączenie" },
+        frame:  { label: "Konstrukcja stalowa", hint: "rama, stelaż, wspornik" },
+        weld:   { label: "Spawanie MIG/MAG", hint: "łączenie, wzmocnienia" },
         repair: { label: "Naprawa", hint: "pęknięcia, urwane elementy" },
         grind:  { label: "Szlifowanie", hint: "spoiny, zadziory" },
         cut:    { label: "Cięcie / wiercenie", hint: "na wymiar, otwory" },

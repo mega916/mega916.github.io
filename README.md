@@ -1,6 +1,6 @@
 # Mega-spaw — strona firmowa
 
-Strona usług Mega-spaw: spawanie MIG/MAG, szlifowanie, cięcie, wiercenie. Dolny Śląsk, cała Polska i za granicą.
+Strona Mega-spaw: konstrukcje stalowe, spawanie MIG/MAG, cięcie, szlifowanie, wiercenie. Dolny Śląsk, cała Polska i za granicą.
 
 Adres: https://mega916.github.io/
 
