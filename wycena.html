@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wycena online: spawanie, szlifowanie, cięcie | Mega-spaw</title>
+    <meta name="description" content="Opisz robotę spawalniczą w 4 krokach, a przygotuję wycenę. Spawanie MIG/MAG, szlifowanie, cięcie, wiercenie. Bezpłatnie i bez zobowiązań. Mega-spaw, Dolny Śląsk.">
+    <meta name="theme-color" content="#1e2329">
+    <link rel="canonical" href="https://mega916.github.io/wycena.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mega-spaw">
+    <meta property="og:url" content="https://mega916.github.io/wycena.html">
+    <meta property="og:locale" content="pl_PL">
+    <meta property="og:title" content="Wycena online | Mega-spaw">
+    <meta property="og:description" content="Opisz zlecenie w 4 krokach, a przygotuję wycenę. Bezpłatnie i bez zobowiązań.">
+    <meta property="og:image" content="https://mega916.github.io/og-mega-spaw.jpg">
+    <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+    <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo logo-text" aria-label="Mega-spaw, strona główna">MEGA<span>-SPAW</span></a>
+        <nav aria-label="Menu główne">
+            <ul class="nav">
+                <li><a href="index.html#offer">Oferta</a></li>
+                <li><a href="index.html#applications">Dla kogo</a></li>
+                <li><a href="index.html#process">Jak pracuję</a></li>
+                <li><a href="index.html#faq">Pytania</a></li>
+                <li><a href="wycena.html" aria-current="page">Wycena online</a></li>
+                <li><a href="index.html#contact" class="nav-cta">Kontakt</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="hero page-hero">
+        <div class="container">
+            <p class="eyebrow">Wycena online</p>
+            <h1>Wycena spawania i obróbki stali</h1>
+            <p class="lead">Odpowiedz na 4 pytania i wyślij zapytanie. Odpiszę z ceną i terminem. Bezpłatnie i bez zobowiązań.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container calc">
+    <form id="calc" novalidate>
+        <section class="calc-card">
+            <div class="step-label">Krok 1</div>
+            <h2>Co trzeba zrobić?</h2>
+            <div class="options" id="type-options"></div>
+        </section>
+
+        <section class="calc-card">
+            <div class="step-label">Krok 2</div>
+            <h2>Opis roboty</h2>
+            <div class="field">
+                <label for="desc">Co to za element i co z nim zrobić?</label>
+                <textarea id="desc" rows="3" placeholder="Np. pęknięta rama przyczepy, ok. 40 cm spoiny do zrobienia na nowo."></textarea>
+            </div>
+            <div class="field">
+                <label for="size">Ile tego jest?</label>
+                <select id="size"></select>
+            </div>
+        </section>
+
+        <section class="calc-card">
+            <div class="step-label">Krok 3</div>
+            <h2>Materiał</h2>
+            <div class="row">
+                <div class="field">
+                    <label for="material">Rodzaj stali</label>
+                    <select id="material"></select>
+                </div>
+                <div class="field">
+                    <label for="thickness">Grubość materiału</label>
+                    <select id="thickness"></select>
+                </div>
+            </div>
+        </section>
+
+        <section class="calc-card">
+            <div class="step-label">Krok 4</div>
+            <h2>Gdzie i kiedy</h2>
+            <div class="row">
+                <div class="field">
+                    <label for="city">Miejscowość</label>
+                    <input type="text" id="city" placeholder="Np. Wrocław">
+                </div>
+                <div class="field">
+                    <label for="deadline">Termin</label>
+                    <select id="deadline"></select>
+                </div>
+            </div>
+            <div class="field">
+                <label class="check"><input type="checkbox" id="photos"> Mam zdjęcia albo szkic</label>
+                <small>Zdjęcie miejsca albo szkic z wymiarami bardzo przyspiesza wycenę. Dołączysz je do e-maila w ostatnim kroku.</small>
+            </div>
+        </section>
+
+        <section class="calc-card result" aria-live="polite">
+            <div class="step-label">Twoje zapytanie</div>
+            <table class="breakdown" id="summary"></table>
+            <p class="note">Cenę podam po zapoznaniu się z zapytaniem. Przy większej robocie mogę przyjechać i zobaczyć na miejscu.</p>
+            <div class="actions">
+                <button type="button" class="btn btn-primary" id="show-lead">Wyślij zapytanie o wycenę</button>
+            </div>
+        </section>
+
+        <section class="calc-card hidden" id="lead">
+            <div class="step-label">Ostatni krok</div>
+            <h2>Gdzie wysłać wycenę?</h2>
+            <div class="row">
+                <div class="field">
+                    <label for="name">Imię i nazwisko *</label>
+                    <input type="text" id="name" autocomplete="name" required>
+                </div>
+                <div class="field">
+                    <label for="company">Firma</label>
+                    <input type="text" id="company" autocomplete="organization">
+                </div>
+            </div>
+            <div class="row">
+                <div class="field">
+                    <label for="phone">Telefon *</label>
+                    <input type="tel" id="phone" autocomplete="tel" required>
+                </div>
+                <div class="field">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" autocomplete="email">
+                </div>
+            </div>
+            <div class="callout attach-info">
+                <p><strong>Masz zdjęcia albo szkic?</strong> Po kliknięciu „Wyślij zapytanie” otworzy się e-mail z gotową treścią. Dołącz do niego pliki (spinacz albo „Załącz”), zanim go wyślesz.</p>
+            </div>
+            <p class="note" id="lead-error" role="alert"></p>
+            <div class="actions">
+                <button type="submit" class="btn btn-primary">Wyślij zapytanie</button>
+            </div>
+            <p class="success hidden" id="lead-ok">Dziękuję! Otworzył się Twój program pocztowy z gotową wiadomością. Dołącz zdjęcia, jeśli masz, i kliknij „Wyślij”. Odezwę się najszybciej, jak to możliwe.</p>
+        </section>
+    </form>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <span class="logo-text">MEGA<span>-SPAW</span></span>
+        <address class="footer-nap">Mega-spaw · Dolny Śląsk · <a href="mailto:megaspaw1@gmail.com">megaspaw1@gmail.com</a></address>
+        <p class="footer-links"><a href="polityka-prywatnosci.html">Polityka prywatności i cookies</a> · <a href="https://mega-spaw.localo.site/" target="_blank" rel="noopener">Wizytówka Google</a> · <a href="https://plabiak81.github.io/Instal-Tig/" target="_blank" rel="noopener">Instal-TIG (stal nierdzewna)</a></p>
+        <p>© 2026 Mega-spaw — Wszystkie prawa zastrzeżone</p>
+    </div>
+</footer>
+
+<script>
+// Wycena online bez kwot: klient opisuje robotę, a Mega-spaw wycenia ją sam.
+// Listy opcji można zmieniać tutaj.
+const OPCJE = {
+    contactEmail: "megaspaw1@gmail.com",
+    types: {
+        weld:   { label: "Spawanie MIG/MAG", hint: "konstrukcje, łączenie" },
+        repair: { label: "Naprawa", hint: "pęknięcia, urwane elementy" },
+        grind:  { label: "Szlifowanie", hint: "spoiny, zadziory" },
+        cut:    { label: "Cięcie / wiercenie", hint: "na wymiar, otwory" },
+        tig:    { label: "Stal nierdzewna TIG", hint: "przekażę do Instal-TIG" }
+    },
+    size: ["Mała robota (do kilku godzin)", "Średnia (1–2 dni)", "Duża (kilka dni i więcej)", "Nie wiem"],
+    material: ["Stal czarna / konstrukcyjna", "Stal ocynkowana", "Stal nierdzewna", "Nie wiem"],
+    thickness: ["Cienka (do 3 mm)", "Średnia (3–8 mm)", "Gruba (powyżej 8 mm)", "Nie wiem"],
+    deadline: ["Bez pośpiechu", "W ciągu 2 tygodni", "Pilne (w tym tygodniu)", "Do uzgodnienia"]
+};
+
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const fillSelect = (el, list) => { el.innerHTML = list.map(k => `<option>${k}</option>`).join(""); };
+
+$("type-options").innerHTML = Object.entries(OPCJE.types).map(([key, t], i) =>
+    `<label><input type="radio" name="type" value="${key}"${i === 0 ? " checked" : ""}><strong>${t.label}</strong><small>${t.hint}</small></label>`
+).join("");
+fillSelect($("size"), OPCJE.size);
+fillSelect($("material"), OPCJE.material);
+fillSelect($("thickness"), OPCJE.thickness);
+fillSelect($("deadline"), OPCJE.deadline);
+
+const currentType = () => OPCJE.types[document.querySelector("input[name=type]:checked").value];
+
+function rows() {
+    return [
+        ["Rodzaj prac", currentType().label],
+        ["Opis", $("desc").value.trim() || "-"],
+        ["Ilość pracy", $("size").value],
+        ["Materiał", $("material").value],
+        ["Grubość", $("thickness").value],
+        ["Miejscowość", $("city").value.trim() || "-"],
+        ["Termin", $("deadline").value],
+        ["Zdjęcia / szkic", $("photos").checked ? "tak, w załączniku" : "nie"]
+    ];
+}
+
+function render() {
+    $("summary").innerHTML = rows().map(([k, v]) => `<tr><td>${k}</td><td>${esc(v)}</td></tr>`).join("");
+}
+
+$("calc").addEventListener("input", render);
+$("calc").addEventListener("change", render);
+
+$("show-lead").addEventListener("click", () => {
+    $("lead").classList.remove("hidden");
+    $("name").focus();
+});
+
+$("calc").addEventListener("submit", e => {
+    e.preventDefault();
+    const name = $("name").value.trim();
+    const phone = $("phone").value.trim();
+    if (!name || phone.replace(/\D/g, "").length < 9) {
+        $("lead-error").textContent = "Podaj imię i poprawny numer telefonu, żebym mógł oddzwonić.";
+        return;
+    }
+    $("lead-error").textContent = "";
+    const body = [
+        "Dzień dobry,",
+        "proszę o wycenę na podstawie formularza ze strony:",
+        "",
+        rows().map(([k, v]) => `${k}: ${v}`).join("\n"),
+        "",
+        `Imię i nazwisko: ${name}`,
+        `Firma: ${$("company").value.trim() || "-"}`,
+        `Telefon: ${phone}`,
+        `E-mail: ${$("email").value.trim() || "-"}`
+    ].join("\n");
+    const subject = `Zapytanie o wycenę: ${currentType().label} — ${$("company").value.trim() || name}`;
+    location.href = `mailto:${OPCJE.contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    $("lead-ok").classList.remove("hidden");
+});
+
+render();
+</script>
+<script src="cookies.js"></script>
+</body>
+</html>
