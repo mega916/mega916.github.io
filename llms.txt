@@ -1,0 +1,25 @@
+# Mega-spaw
+
+> Mega-spaw to jednoosobowa firma z Sułowa (województwo dolnośląskie, Polska). Wykonuje konstrukcje stalowe dla przemysłu oraz usługi spawania MIG/MAG, cięcia, wiercenia i szlifowania stali. Pracuje na Dolnym Śląsku, w całej Polsce i za granicą.
+
+## Usługi
+- Konstrukcje stalowe: ramy, stelaże, wsporniki, podpory pod maszyny, zbiorniki i rurociągi, wykonywane na wymiar.
+- Spawanie MIG/MAG: łączenie profili, rur i blach, naprawy, wzmocnienia i przeróbki konstrukcji.
+- Cięcie stali (szlifierka kątowa, piła ramowa), wiercenie otworów, szlifowanie spoin i powierzchni.
+- Stal nierdzewna spawana TIG: realizowana przez współpracującą firmę Instal-TIG (https://plabiak81.github.io/Instal-Tig/).
+
+## Dla kogo
+- Zakłady przemysłowe, warsztaty i ślusarnie (podwykonawstwo), gospodarstwa rolne, klienci prywatni.
+
+## Obszar działania
+- Sułów i okolice: Milicz, Trzebnica, Oleśnica, Wrocław; cały Dolny Śląsk, cała Polska, zagranica.
+
+## Kontakt
+- E-mail: megaspaw1@gmail.com
+- Wycena online: https://mega916.github.io/wycena.html
+- Wizytówka Google: https://mega-spaw.localo.site/
+
+## Strony
+- [Strona główna](https://mega916.github.io/): oferta, dla kogo, jak pracuję, najczęstsze pytania, kontakt
+- [Wycena online](https://mega916.github.io/wycena.html): formularz zapytania w 4 krokach
+- [Polityka prywatności](https://mega916.github.io/polityka-prywatnosci.html)
