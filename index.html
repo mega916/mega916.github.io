@@ -26,6 +26,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="video.css">
 
     <script type="application/ld+json">
     {
@@ -122,6 +123,7 @@
         <nav aria-label="Menu główne">
             <ul class="nav">
                 <li><a href="#offer">Oferta</a></li>
+                <li><a href="#filmy">Filmy</a></li>
                 <li><a href="#applications">Dla kogo</a></li>
                 <li><a href="#process">Jak pracuję</a></li>
                 <li><a href="#faq">Pytania</a></li>
@@ -134,7 +136,10 @@
 
 <main id="top">
 
-    <section class="hero">
+    <section class="hero hero-video">
+        <video class="hero-bg" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+            <source src="https://d8j0ntlcm91z4.cloudfront.net/user_3MMLLEd1A6X4yZ1MSWrFHHfPhx0/hf_20261201_061716_d779302e-1958-48b2-b7fa-549fe11cd818.mp4" type="video/mp4">
+        </video>
         <div class="container hero-grid">
             <img src="logo.png" alt="Logo Mega-spaw: konstrukcje stalowe dla przemysłu" class="hero-logo" width="640" height="644">
             <div>
@@ -184,6 +189,32 @@
                     <a href="wycena.html" class="card-link">Zamów wycenę online →</a>
                 </article>
             </div>
+        </div>
+    </section>
+
+    <section id="filmy" class="section video-showcase">
+        <div class="container">
+            <h2>Tak wygląda ta robota</h2>
+            <p class="section-lead">Od pierwszej spoiny w warsztacie po konstrukcję, która stoi i pracuje w zakładzie.</p>
+            <div class="video-grid">
+                <figure class="video-card">
+                    <div class="video-wrap">
+                        <video muted loop playsinline preload="metadata" data-autoplay-visible>
+                            <source src="https://d8j0ntlcm91z4.cloudfront.net/user_3MMLLEd1A6X4yZ1MSWrFHHfPhx0/hf_20261201_062123_dfb7353b-be3f-44d1-9c9f-61e7de6a028b.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <figcaption><strong>W warsztacie</strong><span>Cięcie, spawanie MIG/MAG i sprawdzenie każdej spoiny, zanim konstrukcja wyjedzie.</span></figcaption>
+                </figure>
+                <figure class="video-card">
+                    <div class="video-wrap">
+                        <video muted loop playsinline preload="metadata" data-autoplay-visible>
+                            <source src="https://d8j0ntlcm91z4.cloudfront.net/user_3MMLLEd1A6X4yZ1MSWrFHHfPhx0/hf_20261201_061718_91226e2f-42a4-4e5a-a1c0-523a473fceca.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <figcaption><strong>U klienta</strong><span>Podesty, schody, barierki i podpory pod zbiorniki. Robione pod wymiar i na lata.</span></figcaption>
+                </figure>
+            </div>
+            <p class="video-note">Ujęcia poglądowe. Zdjęcia z moich realizacji pokazuję na życzenie.</p>
         </div>
     </section>
 
@@ -299,6 +330,7 @@
     </div>
 </footer>
 
+<script src="video.js"></script>
 <script src="cookies.js"></script>
 </body>
 </html>
