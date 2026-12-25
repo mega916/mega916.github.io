@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wycena online: konstrukcje stalowe i spawanie | Mega-spaw</title>
-    <meta name="description" content="Opisz konstrukcję stalową albo robotę spawalniczą w 4 krokach, a przygotuję wycenę. Spawanie MIG/MAG, szlifowanie, cięcie, wiercenie. Bezpłatnie i bez zobowiązań. Mega-spaw, Sułów, Dolny Śląsk.">
+    <meta name="description" content="Opisz konstrukcję stalową albo robotę spawalniczą w 4 krokach, a przygotujemy wycenę. Spawanie MIG/MAG, szlifowanie, cięcie, wiercenie. Bezpłatnie i bez zobowiązań. Mega-spaw, Sułów, Dolny Śląsk.">
     <meta name="theme-color" content="#1e2329">
     <link rel="canonical" href="https://mega916.github.io/wycena.html">
     <meta property="og:type" content="website">
@@ -12,7 +12,7 @@
     <meta property="og:url" content="https://mega916.github.io/wycena.html">
     <meta property="og:locale" content="pl_PL">
     <meta property="og:title" content="Wycena online | Mega-spaw">
-    <meta property="og:description" content="Opisz zlecenie w 4 krokach, a przygotuję wycenę. Bezpłatnie i bez zobowiązań.">
+    <meta property="og:description" content="Opisz zlecenie w 4 krokach, a przygotujemy wycenę. Bezpłatnie i bez zobowiązań.">
     <meta property="og:image" content="https://mega916.github.io/og-mega-spaw.jpg">
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
@@ -33,7 +33,7 @@
             <ul class="nav">
                 <li><a href="index.html#offer">Oferta</a></li>
                 <li><a href="index.html#applications">Dla kogo</a></li>
-                <li><a href="index.html#process">Jak pracuję</a></li>
+                <li><a href="index.html#process">Jak pracujemy</a></li>
                 <li><a href="index.html#faq">Pytania</a></li>
                 <li><a href="wycena.html" aria-current="page">Wycena online</a></li>
                 <li><a href="index.html#contact" class="nav-cta">Kontakt</a></li>
@@ -47,7 +47,7 @@
         <div class="container">
             <p class="eyebrow">Wycena online</p>
             <h1>Wycena konstrukcji stalowych i spawania</h1>
-            <p class="lead">Odpowiedz na 4 pytania i wyślij zapytanie. Odpiszę z ceną i terminem. Bezpłatnie i bez zobowiązań.</p>
+            <p class="lead">Odpowiedz na 4 pytania i wyślij zapytanie. Odpiszemy z ceną i terminem. Bezpłatnie i bez zobowiązań.</p>
         </div>
     </section>
 
@@ -110,7 +110,7 @@
         <section class="calc-card result" aria-live="polite">
             <div class="step-label">Twoje zapytanie</div>
             <table class="breakdown" id="summary"></table>
-            <p class="note">Cenę podam po zapoznaniu się z zapytaniem. Przy większej robocie mogę przyjechać i zobaczyć na miejscu.</p>
+            <p class="note">Cenę podamy po zapoznaniu się z zapytaniem. Przy większej robocie możemy przyjechać i zobaczyć na miejscu.</p>
             <div class="actions">
                 <button type="button" class="btn btn-primary" id="show-lead">Wyślij zapytanie o wycenę</button>
             </div>
@@ -146,7 +146,7 @@
             <div class="actions">
                 <button type="submit" class="btn btn-primary">Wyślij zapytanie</button>
             </div>
-            <p class="success hidden" id="lead-ok">Dziękuję! Otworzył się Twój program pocztowy z gotową wiadomością. Dołącz zdjęcia, jeśli masz, i kliknij „Wyślij”. Odezwę się najszybciej, jak to możliwe.</p>
+            <p class="success hidden" id="lead-ok">Dziękujemy! Otworzył się Twój program pocztowy z gotową wiadomością. Dołącz zdjęcia, jeśli masz, i kliknij „Wyślij”. Odezwiemy się najszybciej, jak to możliwe.</p>
         </section>
     </form>
         </div>
@@ -163,7 +163,7 @@
 </footer>
 
 <script>
-// Wycena online bez kwot: klient opisuje robotę, a Mega-spaw wycenia ją sam.
+// Wycena online bez kwot: klient opisuje robotę, a Mega-spaw przygotowuje wycenę.
 // Listy opcji można zmieniać tutaj.
 const OPCJE = {
     contactEmail: "megaspaw1@gmail.com",
@@ -173,7 +173,7 @@ const OPCJE = {
         repair: { label: "Naprawa", hint: "pęknięcia, urwane elementy" },
         grind:  { label: "Szlifowanie", hint: "spoiny, zadziory" },
         cut:    { label: "Cięcie / wiercenie", hint: "na wymiar, otwory" },
-        tig:    { label: "Stal nierdzewna TIG", hint: "przekażę do Instal-TIG" }
+        tig:    { label: "Stal nierdzewna TIG", hint: "przekażemy do Instal-TIG" }
     },
     size: ["Mała robota (do kilku godzin)", "Średnia (1–2 dni)", "Duża (kilka dni i więcej)", "Nie wiem"],
     material: ["Stal czarna / konstrukcyjna", "Stal ocynkowana", "Stal nierdzewna", "Nie wiem"],
@@ -225,7 +225,7 @@ $("calc").addEventListener("submit", e => {
     const name = $("name").value.trim();
     const phone = $("phone").value.trim();
     if (!name || phone.replace(/\D/g, "").length < 9) {
-        $("lead-error").textContent = "Podaj imię i poprawny numer telefonu, żebym mógł oddzwonić.";
+        $("lead-error").textContent = "Podaj imię i poprawny numer telefonu, żebyśmy mogli oddzwonić.";
         return;
     }
     $("lead-error").textContent = "";
